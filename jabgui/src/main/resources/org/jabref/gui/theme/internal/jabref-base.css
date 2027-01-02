@@ -2220,6 +2220,11 @@ We want to have a look that matches our icons in the tool-bar */
     -fx-background-insets: 0,1;
 }
 
+/* Subtle focus indicator, like other focused controls */
+.citation-import-button:focused {
+    -fx-border-color: -color-accent;
+}
+
 .citation-import-menu {
     -fx-padding: 0;
 }

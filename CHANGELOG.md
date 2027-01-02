@@ -31,6 +31,7 @@ Note that this project **does not** adhere to [Semantic Versioning](https://semv
 
 ### Fixed
 
+- We fixed an issue where the add button in the citations tab showed no focus border when selected. [#17892](https://github.com/JabRef/jabref/issues/17892)
 - We fixed an issue where JabRef accessed the AI API key in the system keyring on startup even when AI features were not used. [#18296](https://github.com/JabRef/jabref/pull/18296)
 - We fixed the display of the license and privacy policy in macOS installers. [#18250](https://github.com/JabRef/jabref/pull/18250)
 - We fixed Ed25519 SSH authentication; pure and hybrid ML-DSA SSH keys remain unsupported. [#18134](https://github.com/JabRef/jabref/issues/18134). [apache/mina-sshd#928](https://github.com/apache/mina-sshd/issues/928)
